@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 import React from "react";
-import SafeImage from "@/components/SafeImage";
+import Image from "next/image";
 
 export const metadata: Metadata = {
 	title: "About Us - Heritage & Manufacturing Excellence",
@@ -79,17 +79,17 @@ export default function AboutPage() {
 					</div>
 
 					<div className="relative">
-						<SafeImage
-							src="/assets/images/hero_slide_1.jpg"
+						<Image
+							src="/assets/images/bicycle/kombat/hero-300-red.png"
 							alt="V&U Industries Plant"
 							width={100}
 							height={100}
 							className="rounded-3xl shadow-xl w-full"
 						/>
 						<div className="absolute -bottom-6 -right-3 bg-white p-5 rounded-2xl shadow-xl border border-gray-100 flex items-center gap-4">
-							<SafeImage
+							<Image
 								src="/assets/images/30-years-icon.png"
-								alt="30 Years"
+								alt="10+ Years"
 								width={100}
 								height={100}
 								className="w-12 h-12 object-contain"

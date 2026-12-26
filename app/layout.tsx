@@ -30,7 +30,7 @@ export const metadata: Metadata = {
 			"Precision engineered bicycles manufactured in India. Explore our extensive range of kids and ranger models.",
 		images: [
 			{
-				url: "/assets/images/hero_slide_1.jpg",
+				url: "/assets/images/bicycle/kombat/hero-red.png",
 				width: 1200,
 				height: 630,
 				alt: "Novaine Bikes, Ludhiana",
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
 		title: "Novaine Bikes — Premium Kids & Ranger Bicycles",
 		description:
 			"Precision engineered bicycles manufactured in Ludhiana, India.",
-		images: ["/assets/images/hero_slide_1.jpg"],
+		images: ["assets/images/bicycle/kombat/hero-red.png"],
 	},
 };
 

@@ -13,7 +13,7 @@ export default function Footer() {
 		<>
 			{/* Main Multi-column Footer */}
 			<footer className="bg-slate-950 text-slate-400 text-sm pt-16 pb-8 border-t border-slate-900">
-				<div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-slate-900">
+				<div className="mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-slate-900">
 					{/* Brand Info */}
 					<div className="space-y-4">
 						<div className="font-bold text-white text-base">
@@ -175,7 +175,7 @@ export default function Footer() {
 				</div>
 
 				{/* Bottom Copyright Bar */}
-				<div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+				<div className="mx-auto px-4 sm:px-6 lg:px-8 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
 					<div>
 						<strong>
 							COPYRIGHT 2026 © V&U Industries | Novaine Bikes.

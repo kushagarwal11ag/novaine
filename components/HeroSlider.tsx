@@ -10,23 +10,23 @@ const SLIDES = [
 	{
 		tag: "Popular Kids Series",
 		title: "Kombat",
-		image: "/assets/images/hero_slide_1.jpg", // Desktop image
+		image: "/assets/images/bicycle/kombat/hero-red.png", // Desktop image
 		imageMobile: "", // Mobile image
-		modelId: "hunt-pro",
-		modelName: "Novaine Hunt Pro",
-	},
-	{
-		tag: "Popular Kids Choice",
-		title: "Magnet",
-		image: "/assets/images/hero_slide_2.jpg",
-		imageMobile: "",
 		modelId: "kombat",
 		modelName: "Novaine Kombat",
 	},
 	{
+		tag: "Popular Kids Choice",
+		title: "Magnet",
+		image: "/assets/images/bicycle/magnet/hero-pink.png",
+		imageMobile: "",
+		modelId: "magnet",
+		modelName: "Novaine Magnet",
+	},
+	{
 		tag: "Ultimate Urban MTB",
 		title: "Cyclone",
-		image: "/assets/images/hero_slide_3.jpg",
+		image: "/assets/images/bicycle/cyclone/hero-seagreen.png",
 		imageMobile: "",
 		modelId: "cyclone",
 		modelName: "Novaine Cyclone",
@@ -35,10 +35,10 @@ const SLIDES = [
 		tag: "Flagship Ranger Series",
 		title: "Hunt",
 		highlight: "Pro",
-		image: "/assets/images/hero_slide_4.jpg",
+		image: "/assets/images/bicycle/hunt/hero-black.png",
 		imageMobile: "",
-		modelId: "boomer",
-		modelName: "Novaine Boomer",
+		modelId: "hunt",
+		modelName: "Novaine Hunt Pro",
 	},
 ];
 

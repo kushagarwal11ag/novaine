@@ -6,7 +6,6 @@ import { usePathname, useRouter } from "next/navigation";
 import { Phone, Search, Menu, X, ChevronDown, Mail } from "lucide-react";
 import { PRODUCTS } from "@/data/products";
 import { useEnquiry } from "@/context/EnquiryContext";
-import SafeImage from "./SafeImage";
 import Image from "next/image";
 
 export default function Header() {
@@ -88,7 +87,7 @@ export default function Header() {
 		<>
 			{/* Top Utility Bar */}
 			<div className="bg-gray-950 text-gray-300 text-xs py-2 border-b border-gray-800">
-				<div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-between gap-2">
+				<div className="px-4 sm:px-6 lg:px-8 mx-auto flex flex-wrap items-center justify-between gap-2">
 					<div className="flex items-center gap-4 flex-wrap">
 						<a
 							href="https://wa.me/918758216246"
@@ -114,7 +113,7 @@ export default function Header() {
 
 			{/* Main Sticky Header */}
 			<header className="sticky top-0 z-40 bg-white shadow-sm border-b border-gray-100">
-				<div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+				<div className="mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
 					{/* Brand Logo & Desktop Nav Links */}
 					<nav className="hidden lg:flex items-center gap-7">
 						<Link
@@ -245,7 +244,7 @@ export default function Header() {
 												}}
 												className="w-full text-left flex items-center gap-3 p-3 hover:bg-novaine-purple-light/40 active:bg-novaine-purple-light transition-colors cursor-pointer"
 											>
-												<SafeImage
+												<Image
 													src={p.image}
 													alt={p.name}
 													width={64}
@@ -361,7 +360,7 @@ export default function Header() {
 												}}
 												className="w-full text-left flex items-center gap-3 p-3 hover:bg-novaine-purple-light/40 active:bg-novaine-purple-light transition-colors cursor-pointer"
 											>
-												<SafeImage
+												<Image
 													src={p.image}
 													alt={p.name}
 													width={64}

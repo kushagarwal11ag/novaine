@@ -44,7 +44,7 @@ export default function HomePage() {
 						>
 							<div className="relative h-44 rounded-xl overflow-hidden bg-gray-100 mb-4">
 								<Image
-									src="/assets/images/cat_kids.jpg"
+									src="/assets/images/bicycle/kombat/hero-300-red.png"
 									alt="Kids Bikes"
 									width={200}
 									height={200}
@@ -72,7 +72,7 @@ export default function HomePage() {
 						>
 							<div className="relative h-44 rounded-xl overflow-hidden bg-gray-100 mb-4">
 								<Image
-									src="/assets/images/cat_bicycles.jpg"
+									src="/assets/images/bicycle/cyclone/hero-seagreen.png"
 									alt="Ranger & Adult Bikes"
 									width={200}
 									height={200}
@@ -156,7 +156,7 @@ export default function HomePage() {
 
 						<div className="shrink-0 max-w-sm">
 							<Image
-								src="/assets/images/bicycle/alpha/hero-neon-yellow.jpg"
+								src="/assets/images/bicycle/alpha/hero-black.png"
 								alt="Novaine Bike Engineering"
 								width={200}
 								height={200}
